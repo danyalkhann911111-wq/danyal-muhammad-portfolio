@@ -42,7 +42,7 @@
     var avail = wrapEl.clientWidth;
     if(!avail) return;
     heroLines.forEach(function(s){ s.style.fontSize = "100px"; });
-    var w = heroLines[1].scrollWidth;
+    var w = heroLines[1].getBoundingClientRect().width;
     if(!w) return;
     var size = Math.max(34, Math.min(272, (avail / w) * 100 * 0.995));
     heroLines.forEach(function(s){ s.style.fontSize = size + "px"; });

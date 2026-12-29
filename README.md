@@ -1,6 +1,6 @@
 # Danyal Muhammad — Developer Portfolio
 
-Cinematic personal portfolio of Danyal Muhammad, Computer Science student and aspiring software developer from Mardan, Pakistan.
+Cinematic personal portfolio of Danyal Muhammad, Computer Science student and AI-assisted developer from Mardan, Pakistan. Live at https://danyal-muhammad-portfolio.vercel.app — pushes to `main` deploy automatically via Vercel.
 
 ## Run locally
 
